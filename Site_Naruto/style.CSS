@@ -1,0 +1,102 @@
+/* Fonte inspirada em animes */
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+}
+
+.screen {
+    display: none; /* Esconde todas as telas por padrão */
+}
+
+.screen.active {
+    display: block; /* Mostra apenas a tela ativa */
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #333;
+    border: 2px solid #fd7e14; /* Laranja Naruto */
+    border-radius: 10px;
+    padding: 15px;
+    width: 150px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    border-color: white;
+}
+
+/* --- TELA DE BATALHA --- */
+.battle-arena {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 50px 0;
+}
+
+.fighter img {
+    max-width: 200px;
+    height: auto;
+}
+
+.health-bar-container {
+    width: 200px;
+    height: 20px;
+    background-color: #555;
+    border-radius: 10px;
+    margin: 10px auto;
+}
+
+.health-bar {
+    width: 100%; /* Começa com 100% */
+    height: 100%;
+    background-color: #4caf50; /* Verde */
+    border-radius: 10px;
+    transition: width 0.5s;
+}
+
+#action-log {
+    margin: 20px;
+    font-size: 1.2em;
+    font-style: italic;
+    color: #ffc107; /* Amarelo */
+}
+
+.jutsu-actions {
+    margin-top: 30px;
+}
+
+.jutsu-actions button {
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    background-color: #fd7e14;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+/* Estilo para o card de jutsu quando selecionado */
+.card.selected {
+    border-color: #00ff00; /* Um verde brilhante para destacar */
+    box-shadow: 0 0 10px #00ff00;
+    transform: scale(1.05);
+}
+
+/* Um pequeno ajuste para os parágrafos dentro do card de jutsu */
+.jutsu-card p {
+    font-size: 0.9em;
+    color: #ccc;
+    margin: 5px 0 0;
+}

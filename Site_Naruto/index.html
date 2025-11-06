@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalha de Jutsus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="character-select-screen" class="screen active">
+        <h1>Escolha seu Ninja</h1>
+        <div id="character-list" class="card-container">
+            </div>
+    </div>
+
+    <div id="jutsu-select-screen" class="screen">
+        <h1 id="jutsu-select-title">Escolha 3 Jutsus para...</h1>
+        <div id="jutsu-list" class="card-container">
+            </div>
+        <button id="start-battle-button" disabled>Iniciar Batalha!</button> <br>
+        <button id="change-character-button" class="btn-secondary">Trocar de Personagem</button>
+    </div>
+
+    <div id="battle-screen" class="screen">
+        <div class="battle-arena">
+            <div id="player-side" class="fighter">
+                <h2 id="player-name">Jogador</h2>
+                <div class="health-bar-container">
+                    <div id="player-health" class="health-bar"></div>
+                </div>
+                <img id="player-image" src="" alt="Personagem do Jogador">
+            </div>
+
+            <div id="ai-side" class="fighter">
+                <h2 id="ai-name">Robô</h2>
+                <div class="health-bar-container">
+                    <div id="ai-health" class="health-bar"></div>
+                </div>
+                <img id="ai-image" src="" alt="Personagem da IA">
+            </div>
+        </div>
+        
+        <div id="action-log">Batalha iniciada!</div>
+        
+        <div id="player-jutsus" class="jutsu-actions">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
